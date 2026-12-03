@@ -69,7 +69,7 @@ we want UNESCO to hear EVERY CHILD MATTERS EVERY DAY IN ROSEMONT CANADA NOT JUST
 CHAQUE ENFANT PEUT APPRENDRE ECRITURE-CHINOIS ICI A ROSEMONT ET LASALLE LACHINE ! SI DPJ ABUSE, SPVM VA ARRETER DPJ !
 DPCP ET PROCUREURS WILL CHARGE AND DENOUNCE CONTRE DPJ.
 
-https://www.facebook.com/profile.php?id=100069283956604
+https://www.chineancienne.fr/17e-18e-s/van-braam-voyage-de-l-ambassade-de-la-compagnie-des-indes-orientales-hollandaises-vers-l-empereur-de-la-chine-dans-les-ann%C3%A9es-1794-1795/
 
 canada as a nation FOR REAL exists since 1981-------
 orientation for CITIZENS, canadians - orientation pour tous les canadiens.

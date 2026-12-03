@@ -3,21 +3,31 @@
 **Votez Hu ingénieur en structures.**
 **2026 federale éléction ** 
 'Rosemont - la petite patrie' signifie 'TERRITOIRE DU MOHAWK-DUTCH SOUS LA PROTECTION DE LACHINE DEPUIS ANNÉE 1795 LÉGITIMITÉ CONNUE PAR TOUS et esprit de communication onto avec civilisation that had inspired 
+Cartier and Champlain ET NICOLET ET LASALLE';
 
+POUR L'IMPARTIALITÉ DE JUGES AU CANADA
 
-Cartier and Champlain';
+reviewing complaints against federally appointed superior court judges and associate judges. Enacted through 2023 reforms (Bill C-9), the process introduces layperson participation, sanctions for non-removal misconduct, and a streamlined appeal route.
+Grounds for Removal (s. 80)
+Removal is warranted under section 80 if a judge's conduct undermines public confidence to the point of incapacity due to infirmity, misconduct, failure in judicial execution, or holding an incompatible position. 
+Step-by-Step Review & Escalation Process
+1.	Filing & Initial Screening (ss. 86–91): Complaints submitted are evaluated by  Screening Officer,
+2.	Reviewing Member Assessment (ss. 92–97):  complaints go to Reviewing Member,
+3.	Three-Person Review Panel (ss. 98–105): Comprising a member, a roster judge, and a layperson, this panel can issue remedial sanctions (such as warnings, reprimands, or education orders) for less serious issues or refer serious misconduct to a Hearing Panel.
+4.	Public Hearing Panels (ss. 106–125) A five-person panel (or three-judge reduced panel if facts are undisputed) holds a public hearing led by independent Presenting Counsel. If the section 80 threshold is met, they recommend removal. 
+5.	Appeals & Parliamentary Removal (ss. 130–140):
+o	Decisions can be appealed to a five-judge Appeal Panel and subsequently to the Supreme Court of Canada with leave, replacing older Federal Court reviews.
+o	If removal is upheld, the CJC reports to the Minister of Justice. Under the Constitution Act, 1867, formal removal is executed by the Governor General following a joint address of both houses of Parliament
 
-ex-maire jean drapeau had resources connections from France- Paris, we have our Montreal's friendship city =Shanghai, Chine, ex-mayor Pierre Bourque started such .. we continue in LaSalleLachine, indeed, Lasalle had started, on va continuer.. 
-
-**Urgence pour la justice municipale,
-STM service  on a des reserves de STLongueuil et  STLaval en cas ou STM greve strike we will  have reserve contracts from on-call team from Laval et Longueuil, out-resources to and from LAval Longueuil teams;
-chaque metro station de STM, on aura toilets pour publics usage publiq. access pour public., 
-Montreal
-the montain is yours, not belong to any king, neither British King nor roi Francais, c'est à nous, citoyens! on va re-baptiser pour le nom de la ville ensemble comme
-LaSalleLachine,
-justice pour vous et emplois pour citoyens 
-Olympiq. sites a Lasalle Lachine  future projects in lasalle lachine**
-such generate employment and business for all citizens of Montreal now and both winter and summer Olympiq. games sports events for you.
+**Urgence pour l'IMPATIALITÉ DE JUGES AU CANADA,
+ROSEMONT PETITE PATRIE, C'EST À NOS ENFANTS, PAS À FAUSSE DPJ!
+the montain is ours, not belong to any king, neither British King nor roi Francais, c'est à nous, citoyens! on va re-baptiser pour NOTRE IMMUNITÉ AU AUCUN TAXE, NI GST NON TAXE SUR LE TÉRRAINE DE MOHAWK,  TERRITOIRE DE MOHAWK RECONNUE PAR LA VILLE DE MONTRÉAL,  TERRITOIRE DE MOHAWK-DUTCH HOLLANDAISE RECONNUE PAR LACHINE DEPUIS ANNÉE 1795;
+Y INCLU LaSalleLachine,
+justice pour TOUS LES ENFANTS DONT PARENTS SONT SÉPARÉS DUE À LA RÉVOLUTION ET ÉVOLUTION INDUSTRIELLE et pour CANADIENS
+ future projets LOIS FEDERALE ENRICHIR ÉCRITURES ANGLAISE ET FRANÇAISE PAR IDÉE GRAPHIQUE ANCIENT ÉMOJIS ET ÉMOTICONES
+ POUR LA SANTÉ ET INTÉLLEGENCE MENATLE FINANCÉE PAR FEDERAL**
+ 
+such generate employment and business for all and both KIDS AND OLDERS WILL BE IMMUNE TO AUTISME ETC.
 **droit de'habitation a etre legislate = reglement municipal LAND VALUE BYLAW ACT = pour limiter les valeurs de terrains pour que tous seront capable a acces des prix raisonables ..
 ordinary canadians no need to pay or pay less for those land that poluted by the abuse in 1790 king of canada treaty lands.
 wherever there are police brutality and systematic discrimination, those land in lasalle emard verdun shall be of limited and reduced value for you to buy properties for your first house - maison...**

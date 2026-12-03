@@ -1,8 +1,11 @@
 ![image](https://github.com/United-Nations-Canada/2024-canada-federal-by-election/blob/main/01.jpg) 
 
-**Votez Hu fang, ingénieur en structures.**
-**2025 municipal election municipale** 
-'LasalleLachine' the future name for montreal signifie 'esprit de communication onto avec civilisation that had inspired Cartier and Champlain';
+**Votez Hu ingénieur en structures.**
+**2026 federale éléction ** 
+'Rosemont - la petite patrie' signifie 'TERRITOIRE DU MOHAWK-DUTCH SOUS LA PROTECTION DE LACHINE DEPUIS ANNÉE 1795 LÉGITIMITÉ CONNUE PAR TOUS et esprit de communication onto avec civilisation that had inspired 
+
+
+Cartier and Champlain';
 
 ex-maire jean drapeau had resources connections from France- Paris, we have our Montreal's friendship city =Shanghai, Chine, ex-mayor Pierre Bourque started such .. we continue in LaSalleLachine, indeed, Lasalle had started, on va continuer.. 
 

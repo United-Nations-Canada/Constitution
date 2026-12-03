@@ -7,49 +7,56 @@ Cartier and Champlain ET NICOLET ET LASALLE';
 
 POUR L'IMPARTIALITÉ DE JUGES AU CANADA
 
-reviewing complaints against federally appointed superior court judges and associate judges. Enacted through 2023 reforms (Bill C-9), the process introduces layperson participation, sanctions for non-removal misconduct, and a streamlined appeal route.
+reviewing complaints against federally appointed superior court judges and associate judges. Enacted SINCE  2023 reforms (Bill C-9), the process introduces layperson participation, sanctions for non-removal misconduct, and a streamlined appeal route.
 Grounds for Removal (s. 80)
 Removal is warranted under section 80 if a judge's conduct undermines public confidence to the point of incapacity due to infirmity, misconduct, failure in judicial execution, or holding an incompatible position. 
-Step-by-Step Review & Escalation Process
-1.	Filing & Initial Screening (ss. 86–91): Complaints submitted are evaluated by  Screening Officer,
-2.	Reviewing Member Assessment (ss. 92–97):  complaints go to Reviewing Member,
-3.	Three-Person Review Panel (ss. 98–105): Comprising a member, a roster judge, and a layperson, this panel can issue remedial sanctions (such as warnings, reprimands, or education orders) for less serious issues or refer serious misconduct to a Hearing Panel.
-4.	Public Hearing Panels (ss. 106–125) A five-person panel (or three-judge reduced panel if facts are undisputed) holds a public hearing led by independent Presenting Counsel. If the section 80 threshold is met, they recommend removal. 
-5.	Appeals & Parliamentary Removal (ss. 130–140):
-o	Decisions can be appealed to a five-judge Appeal Panel and subsequently to the Supreme Court of Canada with leave, replacing older Federal Court reviews.
-o	If removal is upheld, the CJC reports to the Minister of Justice. Under the Constitution Act, 1867, formal removal is executed by the Governor General following a joint address of both houses of Parliament
+
+l'article 80 de la Loi sur les juges (L.R.C. (1985), ch. J-1) du Canada :
+
+Révocation – Justification
+La révocation d'un juge est justifiée si son maintien en poste mine la confiance du public au point de le rendre inapte à ses fonctions, pour des motifs tels que l'invalidité, l'inconduite, un manquement aux devoirs ou une situation d'incompatibilité perçue par un observateur raisonnable.
+
+...... reports to the Minister of Justice. Under the Constitution Act, 1867, formal removal is executed by the Governor General following a joint address of both houses of Parliament
 
 **Urgence pour l'IMPATIALITÉ DE JUGES AU CANADA,
 ROSEMONT PETITE PATRIE, C'EST À NOS ENFANTS, PAS À FAUSSE DPJ!
 the montain is ours, not belong to any king, neither British King nor roi Francais, c'est à nous, citoyens! on va re-baptiser pour NOTRE IMMUNITÉ AU AUCUN TAXE, NI GST NON TAXE SUR LE TÉRRAINE DE MOHAWK,  TERRITOIRE DE MOHAWK RECONNUE PAR LA VILLE DE MONTRÉAL,  TERRITOIRE DE MOHAWK-DUTCH HOLLANDAISE RECONNUE PAR LACHINE DEPUIS ANNÉE 1795;
 Y INCLU LaSalleLachine,
 justice pour TOUS LES ENFANTS DONT PARENTS SONT SÉPARÉS DUE À LA RÉVOLUTION ET ÉVOLUTION INDUSTRIELLE et pour CANADIENS
- future projets LOIS FEDERALE ENRICHIR ÉCRITURES ANGLAISE ET FRANÇAISE PAR IDÉE GRAPHIQUE ANCIENT ÉMOJIS ET ÉMOTICONES
- POUR LA SANTÉ ET INTÉLLEGENCE MENATLE FINANCÉE PAR FEDERAL**
+ future projets LOIS FEDERALE ENRICHIR ÉCRITURES ANGLAISE ET FRANÇAISE PAR IDÉE GRAPHIQUE ANCIENT ÉMOJIS ET ÉMOTICONES SIMPLIFIÉS CHINOISE
+ POUR LA SANTÉ ET INTÉLLEGENCE MENATLE FINANCÉE PAR FÉDERAL
  
-such generate employment and business for all and both KIDS AND OLDERS WILL BE IMMUNE TO AUTISME ETC.
-**droit de'habitation a etre legislate = reglement municipal LAND VALUE BYLAW ACT = pour limiter les valeurs de terrains pour que tous seront capable a acces des prix raisonables ..
-ordinary canadians no need to pay or pay less for those land that poluted by the abuse in 1790 king of canada treaty lands.
-wherever there are police brutality and systematic discrimination, those land in lasalle emard verdun shall be of limited and reduced value for you to buy properties for your first house - maison...**
+ C'EST DEVOIR AU Conseil national de recherches Canada, organisme de recherche et d'innovation du Canada, est à l'origine de découvertes qui façonnent l'avenir de notre pays. **
+ 
+such generate employment and business for all and both KIDS AND OLDERS WILL BE IMMUNE TO AUTISME NEITHER MÉMORY-LOSS ETC.
+**droit de'habitation a etre legislate = reglement FÉDERAL LAND VALUE ACT = pour limiter les valeurs de terrains pour que tous seront capable a acces des prix raisonables ..
+NO TAXES ON those MOHAWK land PROTECTED by the DUTCH-CHINESE SINCE 1795.
 
-**Modifier by-law - penal  en vandalism et une législation de city by-law code basé sur un système de moralité cohérente selon expertise en santé et  modifier act des juges pour l'impartialité des juges et faciliter les litiges par les citoyens contre les gouvernements.** 
-**To legislate a city by law on logo act based on psycology et écology :**
-**Written simplified Chinese shall be official logo scripture-language here, while English and French are still valid written phonetic languages in Canada.**
 
-Vote hu fang, engineer on structures, 
+Sur les réserves autochtones ET ROSEMONT MOHAWK TERRITOIRE au Canada Québec, les membres inscrits des Premières Nations bénéficient d'une exemption de taxes (TPS, TVQ, TVH) sur les biens et services acquis ou livrés sur le territoire d'une réserve. Des systèmes automatisés sont continuellement développés par Revenu Québec pour faciliter cette exemption directement au point de vente pour certains produits,
+NOS Propositions politiques abolir des taxes sur un territoire spécifique À ROSEMONT LA PETITE PATRIE DE MOHAWK DÉPUIS ANNÉE 1795,
+
+vous faites référence aux débats politiques récents concernant le territoire MOHAWK-HOLLANDAISE SUR LA PROTECTION DE LA CHINE DEPUIS  ANNÉE 1795 CONNU PAR TOUS.
+wherever there are police brutality and systematic discrimination, those land in ROSEMONT shall be of limited and reduced value, NO NEED TO PAY ANY propertie TAXEs..**
+
+**Modifier CRIMINAL CODE, law - penal  en vandalism et une législation FÉDERALE law code basé sur un système de moralité cohérente selon expertise en santé et  modifier act des juges pour l'impartialité des juges et faciliter les litiges par NOS citoyens contre les gouvernements.** 
+**To legislate a law on logo act based on psycology et écology :**
+**Written simplified Chinese shall be official logo scripture here, while English and French are TO BE ENRICHED FOR MENTAL HEALTH in Canada.**
+
+Vote INGÉNIEUR Hu , engineer on structures, 
 我是胡昉工程師源自胡雪岩家族，hu fang 
-all over Montreal 选區2025 Oct.- November 月，
+all over Montreal 选區2026 DÉCEMBRE 月，
 拜托所有中日韓越南華僑 etc. 助选，为加拿大完善司法公正,
 ..
-...reglement  municipal  legislation...
-For justice and protection of Canadians free from phobias and free from all forms of abuse by the governments of Canada by modification of the penal city by law  code and legislation of a penal reglement municipal code in Canada based on a coherent moral system as per experts on mental health et écology. 
-Disciplinez les judges in Montreal for impartiality.
+...FÉDERAL  législation...
+For justice and protection of Canadians free from phobias and free from all forms of abuse by the governments of Canada by modification of the CRIMINAL CODE in Canada based on a coherent moral system as per experts on mental health et écology. 
+Disciplinez les judges in ROSEMONT for impartiality.
 ....
 Spoken languages are the same as existing 2,
 French and English, while written scripture shall be écological and for human psycology,
 Simplified Chinese is more écological and human than French and English.
 Such practice is well established in Japan where Han Chinese writings are fonctional well.
-French and English are only useful for Olympiq. games and sports events and tourism, so let us build future sites in lasalleLachine.
+French and English are only useful for Olympiq. games and sports events and tourism, so let us build future sites in ROSEMONT MOHAWK DUTCH LAND SINCE 1795.
 
 On va preparer les bureax pour NU, 
 we offer sites for UNESCO of United Nations offices.
@@ -58,9 +65,9 @@ https://www.unesco.org/en/articles/peng-liyuan-named-unesco-special-envoy-advanc
 https://www.lesoleil.com/communiques-de-presse/2025/09/21/cgtn-peng-liyuan-sen-remet-au-girl-power-ou-lappel-de-la-premiere-dame-de-chine-a-lautonomie-feminine-par-leducation-scientifique-GVOLQJFSNNCX3APYNW7FSWEEYU/
 https://news.cgtn.com/news/2025-09-20/Peng-Liyuan-calls-to-empower-women-with-science-education-1GORJugaKwo/p.html
 
-we want UNESCO to hear EVERY CHILD MATTERS EVERY DAY IN MONTREAL CANADA NOT JUST ONCE A YEAR THE END OF SEPTEMBRE!
-CHAQUE ENFANT PEUT APPRENDRE ECRITURE-CHINOIS ICI A MONTREAL LASALLE LACHINE ! SI DPJ ABUSE, SPVM VA ARRETER DPJ !
-DPCP ET PROCUREURS MUNICIPALS WILL CHARGE AND DENOUNCE CONTRE DPJ.
+we want UNESCO to hear EVERY CHILD MATTERS EVERY DAY IN ROSEMONT CANADA NOT JUST ONCE A YEAR THE END OF SEPTEMBRE!
+CHAQUE ENFANT PEUT APPRENDRE ECRITURE-CHINOIS ICI A ROSEMONT ET LASALLE LACHINE ! SI DPJ ABUSE, SPVM VA ARRETER DPJ !
+DPCP ET PROCUREURS WILL CHARGE AND DENOUNCE CONTRE DPJ.
 
 https://www.facebook.com/profile.php?id=100069283956604
 

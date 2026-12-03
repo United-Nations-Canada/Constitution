@@ -77,18 +77,19 @@ constitution base of canada = the true history of pre-canada
 vrai histoire du pre- canada:Chinese civilization existed since 1497 in the mind of Giovn John Caboto and physically on the Nicholet about 1580 in pre-canada;
 there is no God but Allah; there is no USEFUL written SCRIPTURE but Chinese writting FOR ALL KIDS TO LEARN , TO USE FOR MENTAL HEALTH FOR ALL !
 the nature of oriented human beings (including non orientals ) is good; 
-selon les etudes profondes , according to researches, the exclusion of chinese since 1923 or since 1700 in canada caused all the world wars, OCCIDENTAL MENTALITÉ IS BASED ON CONFLICTS, DISCONNECTED OFF AWAY FROM HUMAN NATURE IN GOD,
-about 98% judges in canada willfully excluded EQUAL chinese canadians and their facts and their social context and circumstances, such caused willful errors by judges in canada;
-the only ecological solution is to use written chinese as LOGO SIGNS IN MONTREAL AND the third written language in canada AS JAPAN DOES,
+selon les etudes profondes , according to researches, the exclusion of chinese since 1923 or since 1700 in canada caused all the world wars, OCCIDENTAL MENTALITÉ IS BASED ON CONFLICTS, DISCONNECTED OFF AWAY FROM HUMAN NATURE PARTI DU PARADIS OF GOD,
+about 98% judges in canada willfully excluded EQUAL chinese canadians and their facts and their social context and circumstances, such caused willful errors ERREURS PRÉMÉDITÉS by judges JUGES AU canada;
+the only ecological solution is to use written chinese as LOGO SIGNS IN ROSEMONT AND the 2 written languageS in canada HAVE TO BE ENRICHED AS JAPAN DOES, DOIVENT ETRE ENRICHIÉS PAR IDÉE GRAPHIQUE EMOJIS ET ÉMOTICONES ANCIENTS CHINOISE!
 
-candidat MUNICIPAL election 2025: engineer Hu, ingenieur , civl engineering - structures
+candidat election 2026: engineer Hu, ingenieur , civl engineering - structures
 telephone : 1 450 525 5789
 
 Chères canadiens,  dear Canadians :
-Ici 1497-1680, vrai histoire de pré Canada nous sont encore inconnus due la brainwashing par les anglo-saxonne et francophone du Québec et Canada, Laurier, traître qui en effet du fait, la cause principale de guerres mondiales. 
+Ici 1497-1680, vrai histoire de pré-Canada nous sont encore inconnus due la brainwashing par les anglo-saxonne et francophone du Québec et Canada, Laurier, traître qui en effet du fait, la cause principale de guerres mondiales. 
 Grâce à ingénieur Hu, vrai histoire de pré-Canada est selon université 3-rivières et université Laval etc. 
 Que le respect de LA CIVILISATION chinoises 明末清初，est indispensable. 
 Otherwise, chinese remmigration  1780 - 1923, would continue the glory of 1497 - 1680 Chinese civilization in pré-Canada, if anyone wish to exclude oriental civilization in Canada, let him go back to the 1680 - 1780 exclusion of Chinese oriental civilization in pre-canada history since the Vancouver Mckenzie were the start of TOXIC MENTALITÉ of British system, 
-We for mindfulness and mental health of Canadians, on doit déclarer que la civilisation chinoise orientale est la base ici 1497-1680, 1780-2025 ... 
-Tous les juges au suprême court de Canada sont voluntairement ignorants PAR PRE-MÉDITATIONS, C'EST LA VRAI CAUSE DE tragédies de enfant 3 ans de lasalle, Bell was abused by her crazy mother and the DPJ in Montreal, police and prosecution will put DYP before juges in Municipal court of montreal once i am élu as the Mayor of Montreal..
-i will accomplish what those former mayors had not achieved .....
+We for mindfulness and mental health of Canadians, on doit déclarer que la civilisation chinoise orientale est la base ici 1497-1680, 1780-2026 PLUS... 
+Tous les juges au suprême court de Canada sont voluntairement ignorants PAR PRÉ-MÉDITATIONS, C'EST LA VRAI CAUSE DE tragédies de enfant 3 ans de lasalle, Bell was abused by her crazy mother and the DPJ in Montreal, police and prosecution will put DYP before juges in TRIBUNAUX once i am élu as DÉPUTÉ DE ROSEMONT  TOUS LES ENFANTS AURONT SES PETITES PATRIES ET LE MONT SERA EN ROSE ! ET LA VIE EN ROSE A ROSEMONT..
+i will accomplish what those former DÉPUTÉ had not achieved .....I.E., i.e., LA VRAIE PROTECTION DE LA JEUNESSE A ROSEMONT, ON AURA LA VRAIE PETITE PATRIE...
+ET 2IEME ENFANCE POUR TOUS CE QUI N'A PAS ENCORE UNE PETITE PATIRE DE ENFANCE DUE AUX ERREURS PRÉMÉDITÉS PAR JUGES AU CANADA! NOUS HUMAIN VOTE HU PAR MAIN! HUMAN, VOTE HU, MAN!
